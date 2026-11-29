@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Appointment Booking (demo)</title><link rel="stylesheet" href="style.css"></head><body>
+<div class="wrap"><h1>Book an appointment <small>demo</small></h1><p class="sub">Pick a service, a day and a time. Bookings are stored in your browser only.</p>
+<div class="steps"><div class="s on" id="s1">1. Service</div><div class="s" id="s2">2. Day and time</div><div class="s" id="s3">3. Your details</div></div>
+<section id="p1"><div id="svc" class="cards"></div></section>
+<section id="p2" hidden><div id="days" class="days"></div><div id="slots" class="slots"></div><button class="ghost" data-back="p1">Back</button></section>
+<section id="p3" hidden><form id="f"><div class="sum" id="sum"></div><input id="n" placeholder="Full name" required><input id="ph" placeholder="Phone (digits only)" pattern="[0-9+ ]{7,15}" required><button>Confirm booking</button><button type="button" class="ghost" data-back="p2">Back</button></form></section>
+<section id="done" hidden><div class="ok"><h2>Booked!</h2><p id="msg"></p><button id="again">Book another</button></div></section>
+<h3>My bookings</h3><ul id="my"></ul></div><script src="app.js"></script></body></html>
